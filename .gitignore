@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+venv/
+env/
+.venv/
+_virtualenv/
+.virtualenv/
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Editor-specific files
+#.vscode/
+
+# Package management
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
